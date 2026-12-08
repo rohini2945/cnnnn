@@ -3,6 +3,18 @@
 EXPERIMENT 6:
 Go-Back-N
 
+6. Go-Back-N Sliding Window Protocol
+Aim: Simulate Go-Back-N ARQ protocol.
+
+Logic: The sender can send multiple frames within a window without waiting for individual acknowledgements. If a frame is lost, that frame and all following unacknowledged frames are retransmitted.
+
+Solution:
+1. Set the sender window size.
+2. Send multiple frames.
+3. Receiver checks the frames in order.
+4. Receiver sends acknowledgements.
+5. If a frame is lost, retransmit that frame and all subsequent unacknowledged frames.
+
 COMPILE COMMAND:
 g++ server.cpp -o server.exe -lws2_32
 g++ client.cpp -o client.exe -lws2_32
