@@ -3,6 +3,18 @@
 EXPERIMENT 5:
 one bit ARQ
 
+5. One Bit ARQ – Sliding Window Protocol
+Aim: Simulate One Bit ARQ protocol in peer-to-peer communication.
+
+Logic: It uses sequence numbers 0 and 1 to send frames and acknowledgements. If an acknowledgement is not received, the frame is retransmitted.
+
+Solution:
+1. Sender sends one frame.
+2. Receiver checks the frame.
+3. Receiver sends an acknowledgement (ACK).
+4. Sender receives ACK and sends the next frame.
+5. If ACK is not received, resend the frame.
+
 COMPILE COMMAND:
 g++ server.cpp -o server.exe -lws2_32
 g++ client.cpp -o client.exe -lws2_32
